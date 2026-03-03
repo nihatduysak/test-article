@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ecf2f8;
+}
+
+.container {
+  max-width: 726px;
+  margin-inline: auto;
+}
+
+.article-component {
+  display: flex;
+  background-color: #FFF;
+}
+
+.article-content {
+  padding: 32px 36px 25px 26px;
+
+  h2 {
+    font-size: 20px;
+    line-height: 28px;
+    color: #48556A;
+    margin-bottom: 12px;
+  }
+}
+
+.article-pragraf {
+    font-size: 13px;
+    line-height: 20px;
+    color: #6E8098;
+    margin-bottom: 20px;
+}
+
+.mobile-bg {
+  display: none;
+}
+
+.profile-card {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.article-footer {
+  background-color: #48556A;
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  /* margin-inline: auto; genişlik ölçüsü olmadığı zaman neye göre ortalayacağını bilemez !! */
+  padding-block: 22px ;
+  align-items: center;
+}
+
+@media (width < 767px) {
+  .article-component {
+    flex-direction: column;
+  }
+
+  .mobile-bg {
+    display: block;
+  }
+
+  .desktop-bg {
+    display: none;
+  }
+}
